@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Jamshid",
+        "email": "jamshid@rest.com",
+        "age": 28,
+        "city": "Tashkent"
+    },
+    {
+        "id": 2,
+        "name": "Bekzod",
+        "email": "bekzod@rest.com",
+        "age": 34,
+        "city": "Samarkand"
+    },
+    {
+        "id": 3,
+        "name": "John",
+        "email": "john@rest.com",
+        "age": 22,
+        "city": "Bukhara"
+    },
+    {
+        "id": 4,
+        "name": "Dmitry",
+        "email": "dmitry@rest.com",
+        "age": 45,
+        "city": "Fergana"
+    },
+    {
+        "id": 5,
+        "name": "Kim Chin In",
+        "email": "kim@rest.com",
+        "age": 31,
+        "city": "Andijan"
+    }
+]

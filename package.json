@@ -1,0 +1,12 @@
+{
+    "name": "json-api-node-basic",
+    "version": "1.0.0",
+    "description": "Simple JSON REST API",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "dotenv": "^16.0.0"
+    }
+}
